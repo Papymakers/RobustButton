@@ -1,0 +1,17 @@
+{
+  "name": "RobustButton",
+  "version": "1.0.0",
+  "description": "Robust push-button handling for electrically noisy environments. Rejects EMI transients (relay/contactor switching, tariff changeover) that ordinary debouncing lets through, using non-blocking temporal confirmation instead of mere RC smoothing. ISR only sets a flag; confirmation happens in loop() by re-reading the pin after a delay.",
+  "keywords": "button, debounce, emi, noise, interrupt, isr, esp32, arduino",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Papymakers/robust-button.git"
+  },
+  "authors": [
+    { "name": "Denis Mattera", "url": "https://papymakers.com" }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "RobustButton.h"
+}

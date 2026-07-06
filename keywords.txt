@@ -1,0 +1,8 @@
+RobustButton	KEYWORD1
+begin	KEYWORD2
+update	KEYWORD2
+isPressed	KEYWORD2
+glitchCount	KEYWORD2
+resetGlitchCount	KEYWORD2
+setConfirmMs	KEYWORD2
+setDebounceMs	KEYWORD2
